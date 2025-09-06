@@ -1,0 +1,49 @@
+function drawSquare(size, char)
+{
+    let i = 0
+    while (i < size)
+    {
+        let j = 0
+        while (j < size)
+        {
+            printRaw(char)
+            j = j + 1
+        }
+        print("");
+        i = i + 1
+    }
+}
+
+
+function drawRect(width, height, char)
+{
+    let i = 0
+    while (i < height)
+    {
+        let j = 0
+        while (j < width)
+        {
+            printRaw(char)
+            j = j + 1
+        }
+        print("");
+        i = i + 1
+    }
+}
+
+
+function drawTriangle(height, char)
+{
+    let i = 0
+    while (i < height)
+    {
+        let j = 0
+        while (j <= i)
+        {
+            printRaw(char)
+            j = j + 1
+        }
+        print("");
+        i = i + 1
+    }
+}

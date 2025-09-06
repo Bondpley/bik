@@ -1,0 +1,25 @@
+function factorial(n) {
+    let i = 1;
+    let result = 1;
+    while (i <= toNumber(n)) {
+        result = result * i;
+        i = i + 1;
+    }
+    return result;
+}
+
+function sumUpTo(n) {
+    let sum = 0;
+    let i = 1
+    for (i <= n; i = i + 1) {
+        sum = sum + i;
+    }
+    return sum;
+}
+
+let numStr = input("Enter a number: ");
+let num = toNumber(numStr);
+let gh = factorial(numStr);
+let gg = (numStr);
+print("number is: "+ gh);
+print("number is: "+ gg);

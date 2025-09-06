@@ -1,0 +1,10 @@
+let name = input("Name: ");
+let minAge = 18;
+print("Hello, " + name + "!");
+let age = input("Age: ");
+let ageNum = toNumber(age);
+if (ageNum > minAge) {
+    print("You Adult!");
+} else {
+    print("You are not adult.");
+}

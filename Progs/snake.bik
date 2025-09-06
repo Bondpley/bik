@@ -1,0 +1,69 @@
+let snake = [[5,5]];
+let direction = "right";
+let food = [10, 5];
+let score = 0;
+let width = 20;
+let height = 10;
+
+function draw() {
+    let y = 0;
+    while (y < height) {
+        let x = 0;
+        let row = "";
+        while (x < width) {
+            let part = " ";
+            let i = 0;
+            while (i < length(snake)) {
+                let seg = get(snake, i);
+                if (get(seg,0) == x && get(seg,1) == y) {
+                    part = "O";
+                }
+                i = i + 1;
+            }
+            if (get(food,0) == x && get(food,1) == y) {
+                part = "*";
+            }
+            row = row + part;
+            x = x + 1;
+        }
+        print(row);
+        y = y + 1;
+    }
+    print("Score: " + score);
+}
+
+function move() {
+    let head = get(snake, length(snake)-1);
+    let hx = get(head,0);
+    let hy = get(head,1);
+
+    if (direction == "up") hy = hy - 1;
+    if (direction == "down") hy = hy + 1;
+    if (direction == "left") hx = hx - 1;
+    if (direction == "right") hx = hx + 1;
+
+    let newHead = [hx, hy];
+
+    if (hx == get(food,0) && hy == get(food,1)) {
+        score = score + 1;
+        food = [ (score * 3) % width, (score * 7) % height ];
+    } else {
+        popFront(snake);
+    }
+    pushBack(snake, newHead);
+}
+
+let steps = 0;
+while (steps < 30) {
+    clear();
+    draw();
+    move();
+
+    if (steps % 5 == 0) {
+        if (direction == "right") direction = "down";
+        else if (direction == "down") direction = "left";
+        else if (direction == "left") direction = "up";
+        else direction = "right";
+    }
+    steps = steps + 1;
+}

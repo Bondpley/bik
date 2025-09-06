@@ -1,0 +1,16 @@
+import("3d");
+import("text");
+
+drawSquare(5, "#")
+drawRect(8, 3, "#")
+drawTriangle(4, "#")
+
+drawText("H", "*")
+print("");
+drawText("E", "*")
+print("");
+drawText("L", "*")
+print("");
+drawText("L", "*")
+print("");
+drawText("O", "*")

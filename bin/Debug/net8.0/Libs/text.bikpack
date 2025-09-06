@@ -1,0 +1,471 @@
+function drawA(char)
+{
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+}
+
+function drawB(char)
+{
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + " ");
+    print("");
+}
+
+function drawC(char)
+{
+    printRaw(" " + char + char);
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(" " + char + char);
+    print("");
+}
+
+function drawD(char)
+{
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + " ");
+    print("");
+}
+
+function drawE(char)
+{
+    printRaw(char + char + char);
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + char + char);
+    print("");
+}
+
+function drawF(char)
+{
+    printRaw(char + char + char);
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+}
+
+function drawG(char)
+{
+    printRaw(" " + char + char + char);
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " " + char + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(" " + char + char);
+    print("");
+}
+
+function drawH(char)
+{
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+}
+
+function drawI(char)
+{
+    printRaw(char + char + char);
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(char + char + char);
+    print("");
+}
+
+function drawJ(char)
+{
+    printRaw("  " + char + char);
+    print("");
+    printRaw("   " + char);
+    print("");
+    printRaw("   " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(" " + char);
+    print("");
+}
+
+function drawK(char)
+{
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+}
+
+function drawL(char)
+{
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + char + char);
+    print("");
+}
+
+function drawM(char)
+{
+    printRaw(char + "   " + char);
+    print("");
+    printRaw(char + char + char + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+}
+
+function drawN(char)
+{
+    printRaw(char + "   " + char);
+    print("");
+    printRaw(char + char + "  " + char);
+    print("");
+    printRaw(char + " " + char + " " + char);
+    print("");
+    printRaw(char + "  " + char + char);
+    print("");
+    printRaw(char + "   " + char);
+    print("");
+}
+
+function drawO(char)
+{
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+}
+
+function drawP(char)
+{
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(char + " ");
+    print("");
+}
+
+function drawQ(char)
+{
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(" " + char + char);
+    print("");
+    printRaw("   " + char);
+    print("");
+}
+
+function drawR(char)
+{
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+}
+
+function drawS(char)
+{
+    printRaw(" " + char + char);
+    print("");
+    printRaw(char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw("   " + char);
+    print("");
+    printRaw(char + char);
+    print("");
+}
+
+function drawT(char)
+{
+    printRaw(char + char + char);
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+}
+
+function drawU(char)
+{
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+}
+
+function drawV(char)
+{
+    printRaw(char + "   " + char);
+    print("");
+    printRaw(char + "   " + char);
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw("  " + char + " ");
+    print("");
+}
+
+function drawW(char)
+{
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + " " + char);
+    print("");
+    printRaw(char + char + char + char);
+    print("");
+    printRaw(char + "   " + char);
+    print("");
+}
+
+function drawX(char)
+{
+    printRaw(char + " " + char);
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw("  " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(char + " " + char);
+    print("");
+}
+
+function drawY(char)
+{
+    printRaw(char + " " + char);
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw("  " + char + " ");
+    print("");
+    printRaw("  " + char + " ");
+    print("");
+    printRaw("  " + char + " ");
+    print("");
+}
+
+function drawZ(char)
+{
+    printRaw(char + char + char);
+    print("");
+    printRaw("   " + char);
+    print("");
+    printRaw("  " + char + " ");
+    print("");
+    printRaw(" " + char + " ");
+    print("");
+    printRaw(char + char + char);
+    print("");
+}
+
+function drawText(letter, char)
+{
+    if (letter == "A")
+    {
+        drawA(char);
+    }
+    if (letter == "B")
+    {
+        drawB(char);
+    }
+    if (letter == "C")
+    {
+        drawC(char);
+    }
+    if (letter == "D")
+    {
+        drawD(char);
+    }
+    if (letter == "E")
+    {
+        drawE(char);
+    }
+    if (letter == "F")
+    {
+        drawF(char);
+    }
+    if (letter == "G")
+    {
+        drawG(char);
+    }
+    if (letter == "H")
+    {
+        drawH(char);
+    }
+    if (letter == "I")
+    {
+        drawI(char);
+    }
+    if (letter == "J")
+    {
+        drawJ(char);
+    }
+    if (letter == "K")
+    {
+        drawK(char);
+    }
+    if (letter == "L")
+    {
+        drawL(char);
+    }
+    if (letter == "M")
+    {
+        drawM(char);
+    }
+    if (letter == "N")
+    {
+        drawN(char);
+    }
+    if (letter == "O")
+    {
+        drawO(char);
+    }
+    if (letter == "P")
+    {
+        drawP(char);
+    }
+    if (letter == "Q")
+    {
+        drawQ(char);
+    }
+    if (letter == "R")
+    {
+        drawR(char);
+    }
+    if (letter == "S")
+    {
+        drawS(char);
+    }
+    if (letter == "T")
+    {
+        drawT(char);
+    }
+    if (letter == "U")
+    {
+        drawU(char);
+    }
+    if (letter == "V")
+    {
+        drawV(char);
+    }
+    if (letter == "W")
+    {
+        drawW(char);
+    }
+    if (letter == "X")
+    {
+        drawX(char);
+    }
+    if (letter == "Y")
+    {
+        drawY(char);
+    }
+    if (letter == "Z")
+    {
+        drawZ(char);
+    }
+}

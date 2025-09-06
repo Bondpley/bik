@@ -1,0 +1,30 @@
+{
+  "name": "bik-language",
+  "displayName": "Bik Language",
+  "description": "",
+  "version": "0.0.1",
+  "publisher": "bondpley",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "bik",
+        "aliases": ["Bik", "bik"],
+        "extensions": [".bik"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "bik",
+        "scopeName": "source.bik",
+        "path": "./syntaxes/bik.tmLanguage.json"
+      }
+    ]
+  }
+}

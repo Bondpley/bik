@@ -1,0 +1,14 @@
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\BimInterpritator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\BimInterpritator.AssemblyInfoInputs.cache
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\BimInterpritator.AssemblyInfo.cs
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\BimInterpritator.csproj.CoreCompileInputs.cache
+C:\Users\BondP\BimInterpritator\bin\Debug\net8.0\BimInterpritator.exe
+C:\Users\BondP\BimInterpritator\bin\Debug\net8.0\BimInterpritator.deps.json
+C:\Users\BondP\BimInterpritator\bin\Debug\net8.0\BimInterpritator.runtimeconfig.json
+C:\Users\BondP\BimInterpritator\bin\Debug\net8.0\BimInterpritator.dll
+C:\Users\BondP\BimInterpritator\bin\Debug\net8.0\BimInterpritator.pdb
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\BimInterpritator.dll
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\refint\BimInterpritator.dll
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\BimInterpritator.pdb
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\BimInterpritator.genruntimeconfig.cache
+C:\Users\BondP\BimInterpritator\obj\Debug\net8.0\ref\BimInterpritator.dll

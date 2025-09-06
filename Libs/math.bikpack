@@ -1,0 +1,7 @@
+function random(min, max) {
+    return random(min, max);
+}
+
+function square(x) {
+    return x * x;
+}
